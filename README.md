@@ -5,7 +5,7 @@
 analysis with honest uncertainty, and a calibrated machine-learning model that ranks flights
 by their risk of leaving 15+ minutes late or being cancelled.
 
-**[Open the interactive dashboard →](docs/index.html)** *(served by GitHub Pages from `/docs`)*
+**[Open the interactive dashboard →](https://alexandertavidian.github.io/flight-delay-risk/)** *(served by GitHub Pages from `/docs`)*
 
 ![Capture curve](reports/figures/05_capture_curve.png)
 
