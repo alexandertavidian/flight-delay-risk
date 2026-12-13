@@ -1,0 +1,129 @@
+{
+  "flights": 336776,
+  "disruption_rate": 0.24101776848706558,
+  "cancellation_rate": 0.024511841698933414,
+  "rate_5am": 0.06758832565284179,
+  "rate_9pm": 0.4017195646208726,
+  "worst_days": {
+    "2013-03-08": 0.7477017364657814,
+    "2013-02-09": 0.7090643274853801,
+    "2013-02-08": 0.6419354838709678
+  },
+  "share_of_disruptions_on_worst_10pct_days": 0.22403873399943328,
+  "visibility": [
+    {
+      "visibility": "< 1 mi",
+      "flights": 5449,
+      "rate": 0.4160396403009727,
+      "lo": 0.3402200385824873,
+      "hi": 0.48839232159606444
+    },
+    {
+      "visibility": "1-3 mi",
+      "flights": 11313,
+      "rate": 0.38734199593388136,
+      "lo": 0.33476472514745254,
+      "hi": 0.43137995831989945
+    },
+    {
+      "visibility": "3-6 mi",
+      "flights": 13322,
+      "rate": 0.33155682329980485,
+      "lo": 0.2848257444159208,
+      "hi": 0.37822328775685826
+    },
+    {
+      "visibility": "6-10 mi",
+      "flights": 26397,
+      "rate": 0.2989733681857787,
+      "lo": 0.26276778374722004,
+      "hi": 0.3364025504878523
+    },
+    {
+      "visibility": "10 mi (clear)",
+      "flights": 278739,
+      "rate": 0.22175942369026222,
+      "lo": 0.2098055864044219,
+      "hi": 0.23566824623400348
+    }
+  ],
+  "carriers": [
+    {
+      "carrier": "DL",
+      "carrier_name": "Delta Air Lines Inc.",
+      "flights": 48110,
+      "raw_rate": 0.17522344626896694,
+      "adjusted_rate": 0.16939814797966338
+    },
+    {
+      "carrier": "US",
+      "carrier_name": "US Airways Inc.",
+      "flights": 20536,
+      "raw_rate": 0.1545578496299182,
+      "adjusted_rate": 0.17536373581376147
+    },
+    {
+      "carrier": "AA",
+      "carrier_name": "American Airlines Inc.",
+      "flights": 32729,
+      "raw_rate": 0.18045158727733815,
+      "adjusted_rate": 0.18094748786930312
+    },
+    {
+      "carrier": "VX",
+      "carrier_name": "Virgin America",
+      "flights": 5162,
+      "raw_rate": 0.18519953506392872,
+      "adjusted_rate": 0.20993734801291622
+    },
+    {
+      "carrier": "UA",
+      "carrier_name": "United Air Lines Inc.",
+      "flights": 58665,
+      "raw_rate": 0.22740986959856815,
+      "adjusted_rate": 0.2251826933079393
+    },
+    {
+      "carrier": "B6",
+      "carrier_name": "JetBlue Airways",
+      "flights": 54635,
+      "raw_rate": 0.24118239223940696,
+      "adjusted_rate": 0.24186834230611337
+    },
+    {
+      "carrier": "MQ",
+      "carrier_name": "Envoy Air",
+      "flights": 26397,
+      "raw_rate": 0.2543849679887866,
+      "adjusted_rate": 0.24824547435172611
+    },
+    {
+      "carrier": "9E",
+      "carrier_name": "Endeavor Air Inc.",
+      "flights": 18460,
+      "raw_rate": 0.30373781148429035,
+      "adjusted_rate": 0.2747412029111128
+    },
+    {
+      "carrier": "FL",
+      "carrier_name": "AirTran Airways Corporation",
+      "flights": 3260,
+      "raw_rate": 0.2929447852760736,
+      "adjusted_rate": 0.2890705636955449
+    },
+    {
+      "carrier": "WN",
+      "carrier_name": "Southwest Airlines Co.",
+      "flights": 12275,
+      "raw_rate": 0.28871690427698576,
+      "adjusted_rate": 0.31771983308620516
+    },
+    {
+      "carrier": "EV",
+      "carrier_name": "ExpressJet Airlines Inc.",
+      "flights": 54173,
+      "raw_rate": 0.347184021560556,
+      "adjusted_rate": 0.34942171554751983
+    }
+  ]
+}
